@@ -6,7 +6,9 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "preview:firebase": "ng build && firebase emulators:start --only hosting",
+    "deploy:firebase": "ng build && firebase deploy --only hosting"
   },
   "private": true,
   "packageManager": "pnpm@10.18.1",
